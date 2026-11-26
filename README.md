@@ -1,3 +1,5 @@
+
+> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=ai-engineering-career-guide). Instant download, one confirm email, unsubscribe anytime.
 <p align="center">
   <h1 align="center">AI Engineer Interview Field Guide</h1>
   <p align="center">
