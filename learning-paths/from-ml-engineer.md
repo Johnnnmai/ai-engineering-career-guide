@@ -57,4 +57,4 @@ I found that ML engineers who transition to AI engineering roles often undersell
 
 Your transition is about adding a new toolkit to an already strong foundation. You are not starting over. You are expanding.
 
-For detailed interview preparation strategies and system design frameworks specific to AI engineering roles, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For detailed interview preparation strategies and system design frameworks specific to AI engineering roles, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

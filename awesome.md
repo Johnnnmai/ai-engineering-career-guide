@@ -2,7 +2,7 @@
 
 A curated collection of 200+ resources for AI Engineers: interview prep, frameworks, tools, learning materials, and community. Maintained by practicing AI Engineers who have been through the interview gauntlet.
 
-For AI Engineer interview prep specifically, I compiled 150+ real questions and frameworks from my experience as an Amazon AI/Robotics Lead PM into [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For AI Engineer interview prep specifically, I compiled 150+ real questions and frameworks from my experience as an Amazon AI/Robotics Lead PM into [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).
 
 ## Contents
 
@@ -167,7 +167,7 @@ Managed AI services from major cloud providers.
 
 Curated sets of AI Engineer interview questions.
 
-- [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie) - 150+ real questions and frameworks. Covers ML theory, LLM system design, RAG architecture, coding rounds, and behavioral questions. Based on actual interview loops at top tech companies.
+- [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD) - 150+ real questions and frameworks. Covers ML theory, LLM system design, RAG architecture, coding rounds, and behavioral questions. Based on actual interview loops at top tech companies.
 - [ML Interview Book by Chip Huyen](https://huyenchip.com/ml-interviews-book/) - Comprehensive guide covering ML fundamentals, math, coding, and system design. Free online version available.
 - [Machine Learning Systems Design by Chip Huyen](https://github.com/chiphuyen/machine-learning-systems-design) - System design framework specifically for ML. Four-step approach: project setup, data pipeline, modeling, serving.
 - [Deep Learning Interviews by Shlomo Kashani](https://github.com/BoltzmannEntropy/interviews.ai) - Hundreds of questions covering deep learning theory, architecture, and implementation.
@@ -369,4 +369,4 @@ See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for guidelines.
 
 ## License
 
-This list is part of [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+This list is part of [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

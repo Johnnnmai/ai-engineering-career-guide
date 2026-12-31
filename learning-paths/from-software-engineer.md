@@ -59,4 +59,4 @@ I found that software engineers who make this transition tend to be pragmatic ab
 
 The interview process for AI engineer roles tests both ML knowledge and engineering skills. You need to close the ML gap, but you do not need a PhD. Most AI engineer interviews test practical application, not theoretical depth.
 
-For a complete breakdown of interview questions, system design patterns, and preparation strategies, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For a complete breakdown of interview questions, system design patterns, and preparation strategies, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

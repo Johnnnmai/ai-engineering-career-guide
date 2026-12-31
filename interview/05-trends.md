@@ -191,4 +191,4 @@ Develop judgment, not just knowledge. Practice making and defending technical de
 
 Stay current but do not chase every new tool. The fundamentals (system design, evaluation, production engineering) are more durable than any specific framework.
 
-For a comprehensive preparation framework that addresses all these trends, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For a comprehensive preparation framework that addresses all these trends, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

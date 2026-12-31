@@ -26,7 +26,7 @@ Design and prototype an agent. Build a tool-calling agent that can complete a mu
 
 A great submission includes a clear `README.md` with setup instructions that actually work on the first try. It includes evaluation results showing you measured quality, not just built features. It demonstrates trade-off awareness: why you chose this embedding model, this chunk size, this retrieval strategy. It handles edge cases gracefully instead of crashing on unexpected input.
 
-The main content on take-home assignments, including detailed walkthroughs and example submissions, is covered in Chapter 9 of [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+The main content on take-home assignments, including detailed walkthroughs and example submissions, is covered in Chapter 9 of [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).
 
 
 ## Key Advice

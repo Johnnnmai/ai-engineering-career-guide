@@ -70,4 +70,4 @@ You understand model behavior at a level that software engineers have to learn f
 
 This depth matters. AI engineering is not just wrapping APIs. Understanding why a model behaves a certain way and what to do about it is the core skill that separates AI engineers from backend engineers who happen to call LLM APIs.
 
-For interview-specific preparation including system design frameworks and common questions, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For interview-specific preparation including system design frameworks and common questions, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

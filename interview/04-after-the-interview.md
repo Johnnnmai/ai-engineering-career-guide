@@ -36,4 +36,4 @@ Rejection from one company does not predict rejection from others. Different com
 
 Wait 6-12 months before re-applying to the same company. Use that time to address the specific gaps that caused the rejection.
 
-For more on turning rejections into preparation improvements and managing multiple interview pipelines, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For more on turning rejections into preparation improvements and managing multiple interview pipelines, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).
