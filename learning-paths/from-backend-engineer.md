@@ -72,4 +72,4 @@ I found that backend engineers also bring a healthy skepticism about ML that is 
 
 The area to watch out for: do not dismiss ML concepts as unnecessary. Some backend engineers treat the model as a black box and focus entirely on infrastructure. Interviewers will test your understanding of why models behave certain ways, not just how to deploy them. You need enough ML knowledge to make informed decisions about model selection, prompt design, and evaluation.
 
-For a complete guide to AI engineer interviews including system design frameworks and ML fundamentals review, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For a complete guide to AI engineer interviews including system design frameworks and ML fundamentals review, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

@@ -159,4 +159,4 @@ Not preparing behavioral stories with AI-specific examples. "Tell me about a mod
 
 Assuming all companies test the same things. Google's process looks nothing like a startup's. Research what each company emphasizes before you interview there.
 
-For detailed preparation strategies, question banks, and system design frameworks, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For detailed preparation strategies, question banks, and system design frameworks, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

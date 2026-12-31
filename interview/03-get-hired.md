@@ -145,7 +145,7 @@ For each target company:
 ## Resources
 
 Books:
-- [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie) for comprehensive interview preparation
+- [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD) for comprehensive interview preparation
 - Designing Machine Learning Systems by Chip Huyen for production ML
 - Machine Learning System Design Interview by Ali Aminian and Alex Xu
 
@@ -229,4 +229,4 @@ Be honest about competing offers. Fabricating offers is risky and unethical. If 
 
 Ask about levels. Sometimes the best negotiation move is not higher pay at the same level, but being placed at a higher level with a correspondingly higher compensation band.
 
-For detailed negotiation scripts and company-specific compensation data, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For detailed negotiation scripts and company-specific compensation data, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

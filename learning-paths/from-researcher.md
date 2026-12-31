@@ -87,4 +87,4 @@ This depth becomes a superpower once you pair it with production skills. The com
 
 I found that researchers who make this transition successfully share one trait: humility about engineering practices. They treat software engineering as a craft worth learning properly, not as a necessary annoyance between them and the interesting ML work. The researchers who struggle are the ones who view production engineering as beneath them.
 
-For interview preparation including how to translate research experience into interview answers, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For interview preparation including how to translate research experience into interview answers, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).

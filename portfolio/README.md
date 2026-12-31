@@ -287,4 +287,4 @@ Pick one project. Start today. A finished beginner project beats an unfinished a
 
 If you are transitioning from software engineering, start with the Production AI API or RAG System. If you are coming from data science, the ML Pipeline or Fine-Tuning Experiment plays to your strengths. If you are coming from ML engineering, the Multi-Agent System or LLM Evaluation Pipeline showcases your depth.
 
-For more on how portfolio projects map to interview questions and what specific companies look for, see [The 0→1 AI Engineer Interview Playbook](https://valenx.org/books/aie).
+For more on how portfolio projects map to interview questions and what specific companies look for, see [The 0→1 AI Engineer Interview Playbook](https://www.amazon.com/dp/B0H2CML9XD).
